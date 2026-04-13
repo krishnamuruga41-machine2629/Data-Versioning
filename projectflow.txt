@@ -1,0 +1,5 @@
+1.create git repo and clone it
+2.create file my_code.py and save it copy code from 
+3. do git add-commit-push
+#pip install dvc
+4. Now we do "dvc init"
