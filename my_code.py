@@ -9,3 +9,8 @@ data = {
 }
 
 df= pd.DataFrame(data)
+
+os.makedirs("data", exist_ok=True)
+df.to_csv("data/sample.csv", index=False)
+print("Data created!")
+
