@@ -1,9 +1,17 @@
 import pandas as pd
+import os
 
-df = pd.read_csv("data/titanic.csv")
+#load data set
+df=pd.read_csv("data/tips.csv")
 
-df["Age"]= df["Age"].fillna(df["Age"].mean())
+#Simple processing(Version 1 data)
+df["tip_percentage"] = df["tip"] / df["total_bill"]
 
+#Create processoed folder
+os.makedirs("data/processed", exist_ok=True)
 
-df.to_csv("data/titanic.csv",index=False)
-print("data processed!")
+#Save processed data
+df.to_csv("data/processed/processed_v1.csv", index=False)
+
+print("Version 1 data processed")
+
